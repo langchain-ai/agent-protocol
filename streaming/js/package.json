@@ -3,6 +3,11 @@
   "version": "0.0.22",
   "description": "TypeScript bindings for the LangChain agent streaming protocol",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/langchain-ai/agent-protocol.git",
+    "directory": "streaming/js"
+  },
   "keywords": [
     "langchain",
     "langgraph",
