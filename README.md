@@ -10,7 +10,7 @@ See the [full OpenAPI docs](https://langchain-ai.github.io/agent-protocol/api.ht
 
 - [Agent Protocol OpenAPI Docs](https://langchain-ai.github.io/agent-protocol/api.html)
 - [Agent Protocol JSON Spec](https://langchain-ai.github.io/agent-protocol/openapi.json)
-- [Agent Streaming Protocol](./streaming/) - streaming primitives, CDDL schema, and generated Python/TypeScript bindings for live agent execution
+- [Agent Streaming Protocol](./streaming/) (deprecated) - streaming primitives, CDDL schema, and generated Python/TypeScript bindings for live agent execution
 - [Agent Protocol Python Server Stubs](./server/) - a Python server, using Pydantic V2 and FastAPI, auto-generated from the OpenAPI spec
 - [LangGraph.js API](https://github.com/langchain-ai/langgraphjs-api/tree/main/libs/langgraph-api) - an open-source implementation of this protocol, for LangGraph.js agents, using in-memory storage
 - [LangGraph Platform](https://www.langchain.com/pricing-langgraph-platform) - a commercial platform that implements a superset of this protocol for deploying any LLM agent in production
@@ -125,6 +125,8 @@ Endpoints:
 Messages have emerged as a core primitive in dealing with LLMs, and as such we have first-class support for messages in Agent Protocol. This is in addition to completely customizable input/output schemas for agents. We define a Message spec, which is a subset of the message formats supported by major LLM providers, such as OpenAI and Anthropic. In all endpoints that expose thread values, there is also a separate `messages` field, which agents can optionally implement.
 
 ## Streaming Primitives
+
+> **The streaming protocol in this section is deprecated.** LangChain's Agent Server and SDKs are moving off it, and its packages, `@langchain/protocol` on npm and `langchain-protocol` on PyPI, get no more releases. The rest of Agent Protocol (runs, threads, store and agents) is not affected.
 
 Agent Protocol also defines a thread-centric streaming protocol for observing and controlling live agent executions. The streaming primitives cover transport framing, filtered subscriptions, replay, namespaces for nested agents, content-block message deltas, tool lifecycle events, run lifecycle events, human-in-the-loop input, state snapshots, updates, checkpoints, tasks, and custom events.
 

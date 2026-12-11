@@ -1,5 +1,10 @@
 # `@langchain/protocol`
 
+> **The agent streaming protocol is deprecated.** LangChain's Agent Server and
+> SDKs are moving off it, and this package gets no more releases. The rest of
+> [Agent Protocol](https://github.com/langchain-ai/agent-protocol) (runs,
+> threads, store and agents) is not affected.
+
 TypeScript bindings for the LangChain agent streaming protocol.
 
 This package publishes the generated TypeScript schema bindings from

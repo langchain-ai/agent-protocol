@@ -23,7 +23,7 @@
     },
     {
       "name": "Streaming",
-      "description": "Thread-scoped streaming endpoints for filtered event streams, command delivery, and WebSocket transport."
+      "description": "Deprecated: see the [streaming protocol deprecation notice](https://github.com/langchain-ai/agent-protocol/blob/main/streaming/README.md).\n\nThread-scoped streaming endpoints for filtered event streams, command delivery, and WebSocket transport."
     },
     {
       "name": "Store",
@@ -1102,8 +1102,9 @@
       "post": {
         "tags": ["Streaming"],
         "summary": "Open Thread SSE Stream",
-        "description": "Open a connection-scoped Server-Sent Events stream for a thread. The request body selects channels, namespace prefixes, optional namespace depth, and an optional sequence number to replay buffered events after. Closing the HTTP connection unsubscribes from this stream.",
+        "description": "Deprecated: see the [streaming protocol deprecation notice](https://github.com/langchain-ai/agent-protocol/blob/main/streaming/README.md).\n\nOpen a connection-scoped Server-Sent Events stream for a thread. The request body selects channels, namespace prefixes, optional namespace depth, and an optional sequence number to replay buffered events after. Closing the HTTP connection unsubscribes from this stream.",
         "operationId": "open_thread_sse_stream",
+        "deprecated": true,
         "parameters": [
           {
             "description": "The ID of the thread whose events should be streamed.",
@@ -1166,8 +1167,9 @@
       "get": {
         "tags": ["Streaming"],
         "summary": "Open Thread WebSocket Stream",
-        "description": "Upgrade to a WebSocket connection for a thread. After the connection is upgraded, clients send streaming protocol commands in-band and receive command responses plus unsolicited events on the same connection. Use `subscription.subscribe`, `subscription.unsubscribe`, and `subscription.reconnect` to manage event filters on the WebSocket.",
+        "description": "Deprecated: see the [streaming protocol deprecation notice](https://github.com/langchain-ai/agent-protocol/blob/main/streaming/README.md).\n\nUpgrade to a WebSocket connection for a thread. After the connection is upgraded, clients send streaming protocol commands in-band and receive command responses plus unsolicited events on the same connection. Use `subscription.subscribe`, `subscription.unsubscribe`, and `subscription.reconnect` to manage event filters on the WebSocket.",
         "operationId": "open_thread_websocket_stream",
+        "deprecated": true,
         "parameters": [
           {
             "description": "The ID of the thread to open over WebSocket.",
@@ -1213,8 +1215,9 @@
       "post": {
         "tags": ["Streaming"],
         "summary": "Send Thread Streaming Command",
-        "description": "Send a streaming protocol command to a thread over HTTP. This endpoint is the request/response companion to the SSE event stream and supports commands such as `run.start`, `input.respond`, `input.inject`, `state.get`, `state.listCheckpoints`, and `state.fork`.",
+        "description": "Deprecated: see the [streaming protocol deprecation notice](https://github.com/langchain-ai/agent-protocol/blob/main/streaming/README.md).\n\nSend a streaming protocol command to a thread over HTTP. This endpoint is the request/response companion to the SSE event stream and supports commands such as `run.start`, `input.respond`, `input.inject`, `state.get`, `state.listCheckpoints`, and `state.fork`.",
         "operationId": "send_thread_streaming_command",
+        "deprecated": true,
         "parameters": [
           {
             "description": "The ID of the thread that should receive the command.",

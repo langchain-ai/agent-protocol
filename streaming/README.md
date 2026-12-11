@@ -1,5 +1,10 @@
 # Agent Streaming Protocol
 
+> **This protocol is deprecated.** LangChain's Agent Server and SDKs are moving
+> off it, and its packages, `@langchain/protocol` on npm and `langchain-protocol`
+> on PyPI, get no more releases. The rest of [Agent Protocol](../README.md)
+> (runs, threads, store and agents) is not affected.
+
 This directory contains the Agent Protocol streaming specification and generated
 language bindings:
 
